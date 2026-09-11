@@ -1,0 +1,10 @@
+{
+    "title": "General",
+    "description": "Cross-cutting reference material that belongs to no single subject: the tooling around the platform, how it is set up, and what it has taught us.",
+    "tags": [
+        "general",
+        "tooling"
+    ],
+    "estimatedReadingMinutes": 90,
+    "slug": "general"
+}
